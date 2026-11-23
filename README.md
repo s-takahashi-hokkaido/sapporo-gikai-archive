@@ -52,14 +52,6 @@
 - 手元に置くなら ZIP をダウンロードする: <https://github.com/s-takahashi-hokkaido/sapporo-gikai-archive/archive/refs/heads/main.zip>（約40MB。展開すると約190MB）
 - 展開したら、[Obsidian](https://obsidian.md/) か [VS Code](https://code.visualstudio.com/) の「フォルダを開く」で開く。表とリンクがそのまま使える。メモ帳で開くと表が崩れ、リンクも効かない。
 
-## 引用するとき
-
-出典の書き方の例:
-
-> 札幌市議会アーカイブ（非公式）「除排雪の体制と費用」、https://github.com/s-takahashi-hokkaido/sapporo-gikai-archive
-
-数字や答弁を引くときは、会議録の原文を開いて確かめ、会議録（会議名と日付）も出典に書く。たとえば「札幌市議会 令和6年第2回定例会（2024年5月27日）」。
-
 ## 誤りを見つけたら
 
 次のどちらかに知らせてほしい。どの話題・区のどの文か（ファイルの名前と文の一部）と、会議録のどの日付と食い違うかがあると、早く直せる。
